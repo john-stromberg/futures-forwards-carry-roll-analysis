@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "futures-forwards-carry-roll-analysis"
+version = "0.1.0"
+description = "Fixed-income futures and forwards carry/roll analysis toolkit."
+authors = ["Portfolio Builder <you@example.com>"]
+readme = "README.md"
+packages = [{ include = "futures_forwards_carry_roll", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.2"
+numpy = "^1.26"
+typer = "^0.12"
+rich = "^13.7"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3"
+pytest-cov = "^7.0"
+ruff = "^0.5"
+black = "^24.8"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q --cov=src/futures_forwards_carry_roll --cov-report=term-missing"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+
+[tool.poetry.scripts]
+carrytool = "cli.main:app"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,4 @@
+contract,instrument,price,spot_price,forward_price,days_to_roll,contract_size
+TUH6,2Y Treasury Future,101.25,100.95,101.40,28,200000
+FVH6,5Y Treasury Future,109.75,109.20,109.90,28,100000
+TYH6,10Y Treasury Future,111.50,110.90,111.85,28,100000
